@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medalist Capital — Recently Closed Grocery-Anchored Retail Transactions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body style="margin:0;">
+<div style="background:#e7e1d2;padding:40px 24px;font-family:'Barlow',Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased;">
+  <div style="max-width:1000px;margin:0 auto;background:#f6f2e7;border:1px solid rgba(43,44,43,0.18);">
+
+    <div style="background:#2B2C2B;padding:20px 36px 18px 36px;">
+      <div style="font-family:'Barlow',Arial,sans-serif;font-size:22px;font-weight:600;letter-spacing:0.28em;text-transform:uppercase;color:#B68400;">Medalist Capital</div>
+      <div style="font-family:'EB Garamond',Georgia,'Times New Roman',serif;font-size:16px;font-weight:500;line-height:1.1;color:#f6f2e7;margin-top:7px;">Recently Closed <span style="font-style:italic;color:#B68400;">Grocery-Anchored Retail Transactions</span></div>
+      <div style="width: 100%; height: 2px; background: #B68400; margin-top: 12px"></div>
+      <div style="font-family:'Barlow',Arial,sans-serif;font-size:12px;font-weight:400;color:#cfc8b6;margin-top:11px;letter-spacing:0.02em;">4 Transactions &nbsp;&middot;&nbsp; $32,700,000 in Capital Placed</div>
+    </div>
+
+    <div style="padding:24px;background:#ffffff;display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+
+      <div style="border:1px solid rgba(43,44,43,0.18);">
+        <img src="grocery-deal-1.png" alt="Timberlyne Shopping Center" style="display:block;width:100%;height:260px;object-fit:cover;">
+        <div style="padding:12px 18px 2px 18px;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:6px;">
+          <div>
+            <div style="font-family:'Barlow',Arial,sans-serif;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:#B68400;">Food Lion Anchored Retail</div>
+            <div style="font-family:'EB Garamond',Georgia,serif;font-size:18px;font-weight:500;color:#2B2C2B;margin-top:1px;">Timberlyne Shopping Center</div>
+            <div style="font-family:'Barlow',Arial,sans-serif;font-size:12px;color:#423C3C;margin-top:1px;">Raleigh–Durham–Cary MSA</div>
+          </div>
+          <div style="font-family:'EB Garamond',Georgia,serif;font-size:22px;font-weight:500;color:#B68400;white-space:nowrap;">$13,000,000</div>
+        </div>
+        <div style="margin:8px 18px 0 18px;padding-top:8px;border-top:1px solid rgba(43,44,43,0.14);font-family:'Barlow',Arial,sans-serif;font-size:12px;color:#423C3C;">Refinance</div>
+        <table style="width:100%;border-collapse:collapse;margin-top:8px;table-layout:fixed;">
+          <tr>
+            <td style="width:22%;padding:8px 8px 8px 18px;border-top:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Size</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">100,000 SF</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;margin-top:6px;">Term</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">5 yrs</div>
+            </td>
+            <td style="width:22%;padding:8px;border-top:1px solid rgba(43,44,43,0.14);border-left:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Pricing</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">5.34% (140 spread)</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;margin-top:6px;">LTV / LTC</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">55.0% LTV</div>
+            </td>
+            <td style="width:22%;padding:8px;border-top:1px solid rgba(43,44,43,0.14);border-left:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Lender / Recourse</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">LifeCo</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:11px;color:#423C3C;margin-top:1px;">Non-Recourse</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;margin-top:6px;">Amort / IO</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">N/A / 5 yrs IO</div>
+            </td>
+            <td style="width:34%;padding:8px 18px 8px 8px;border-top:1px solid rgba(43,44,43,0.14);border-left:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Deal Highlights</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:11px;color:#423C3C;line-height:1.3;margin-top:3px;">Food Lion anchored center</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:11px;color:#423C3C;line-height:1.3;margin-top:3px;">Full term IO with a low 140 spread</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <div style="border:1px solid rgba(43,44,43,0.18);">
+        <img src="grocery-deal-2.png" alt="Franklin Square Shopping Center" style="display:block;width:100%;height:260px;object-fit:cover;">
+        <div style="padding:12px 18px 2px 18px;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:6px;">
+          <div>
+            <div style="font-family:'Barlow',Arial,sans-serif;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:#B68400;">Kroger Anchored Retail</div>
+            <div style="font-family:'EB Garamond',Georgia,serif;font-size:18px;font-weight:500;color:#2B2C2B;margin-top:1px;">Franklin Square Shopping Center</div>
+            <div style="font-family:'Barlow',Arial,sans-serif;font-size:12px;color:#423C3C;margin-top:1px;">Johnson City, TN</div>
+          </div>
+          <div style="font-family:'EB Garamond',Georgia,serif;font-size:22px;font-weight:500;color:#B68400;white-space:nowrap;">$6,500,000</div>
+        </div>
+        <div style="margin:8px 18px 0 18px;padding-top:8px;border-top:1px solid rgba(43,44,43,0.14);font-family:'Barlow',Arial,sans-serif;font-size:12px;color:#423C3C;">Refinance</div>
+        <table style="width:100%;border-collapse:collapse;margin-top:8px;table-layout:fixed;">
+          <tr>
+            <td style="width:22%;padding:8px 8px 8px 18px;border-top:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Size</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">85,122 SF</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;margin-top:6px;">Term</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">5 yrs</div>
+            </td>
+            <td style="width:22%;padding:8px;border-top:1px solid rgba(43,44,43,0.14);border-left:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Pricing</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">5.50%</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;margin-top:6px;">LTV / LTC</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">65.0% LTV</div>
+            </td>
+            <td style="width:22%;padding:8px;border-top:1px solid rgba(43,44,43,0.14);border-left:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Lender / Recourse</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">LifeCo</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:11px;color:#423C3C;margin-top:1px;">Recourse</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;margin-top:6px;">Amort / IO</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">30 yrs / N/A</div>
+            </td>
+            <td style="width:34%;padding:8px 18px 8px 8px;border-top:1px solid rgba(43,44,43,0.14);border-left:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Deal Highlights</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:11px;color:#423C3C;line-height:1.3;margin-top:3px;">Kroger anchored center</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <div style="border:1px solid rgba(43,44,43,0.18);">
+        <img src="grocery-deal-3.png" alt="South Union" style="display:block;width:100%;height:260px;object-fit:cover;">
+        <div style="padding:12px 18px 2px 18px;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:6px;">
+          <div>
+            <div style="font-family:'Barlow',Arial,sans-serif;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:#B68400;">Food Lion Anchored Retail</div>
+            <div style="font-family:'EB Garamond',Georgia,serif;font-size:18px;font-weight:500;color:#2B2C2B;margin-top:1px;">South Union</div>
+            <div style="font-family:'Barlow',Arial,sans-serif;font-size:12px;color:#423C3C;margin-top:1px;">Charlotte, NC</div>
+          </div>
+          <div style="font-family:'EB Garamond',Georgia,serif;font-size:22px;font-weight:500;color:#B68400;white-space:nowrap;">$8,200,000</div>
+        </div>
+        <div style="margin:8px 18px 0 18px;padding-top:8px;border-top:1px solid rgba(43,44,43,0.14);font-family:'Barlow',Arial,sans-serif;font-size:12px;color:#423C3C;">Acquisition Bridge Loan</div>
+        <table style="width:100%;border-collapse:collapse;margin-top:8px;table-layout:fixed;">
+          <tr>
+            <td style="width:22%;padding:8px 8px 8px 18px;border-top:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Size</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">80,000 SF</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;margin-top:6px;">Term</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">5 yrs</div>
+            </td>
+            <td style="width:22%;padding:8px;border-top:1px solid rgba(43,44,43,0.14);border-left:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Pricing</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">5.75%</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;margin-top:6px;">LTV / LTC</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">65.0% LTV</div>
+            </td>
+            <td style="width:22%;padding:8px;border-top:1px solid rgba(43,44,43,0.14);border-left:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Lender / Recourse</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">Bank</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:11px;color:#423C3C;margin-top:1px;">50% to 25% to 0% Recourse Burnoff</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;margin-top:6px;">Amort / IO</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">25 yrs / 3 yrs IO</div>
+            </td>
+            <td style="width:34%;padding:8px 18px 8px 8px;border-top:1px solid rgba(43,44,43,0.14);border-left:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Deal Highlights</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:11px;color:#423C3C;line-height:1.3;margin-top:3px;">Acquisition bridge loan $6.1MM (75% LTPP) initial funding</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:11px;color:#423C3C;line-height:1.3;margin-top:3px;">3 years IO</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <div style="border:1px solid rgba(43,44,43,0.18);">
+        <img src="grocery-deal-4.png" alt="Marion Square" style="display:block;width:100%;height:260px;object-fit:cover;">
+        <div style="padding:12px 18px 2px 18px;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:6px;">
+          <div>
+            <div style="font-family:'Barlow',Arial,sans-serif;font-size:11px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:#B68400;">Food Lion Anchored Retail</div>
+            <div style="font-family:'EB Garamond',Georgia,serif;font-size:18px;font-weight:500;color:#2B2C2B;margin-top:1px;">Marion Square</div>
+            <div style="font-family:'Barlow',Arial,sans-serif;font-size:12px;color:#423C3C;margin-top:1px;">West Virginia</div>
+          </div>
+          <div style="font-family:'EB Garamond',Georgia,serif;font-size:22px;font-weight:500;color:#B68400;white-space:nowrap;">$5,000,000</div>
+        </div>
+        <div style="margin:8px 18px 0 18px;padding-top:8px;border-top:1px solid rgba(43,44,43,0.14);font-family:'Barlow',Arial,sans-serif;font-size:12px;color:#423C3C;">Acquisition</div>
+        <table style="width:100%;border-collapse:collapse;margin-top:8px;table-layout:fixed;">
+          <tr>
+            <td style="width:22%;padding:8px 8px 8px 18px;border-top:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Size</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">124,000 SF</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;margin-top:6px;">Term</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">4 yrs</div>
+            </td>
+            <td style="width:22%;padding:8px;border-top:1px solid rgba(43,44,43,0.14);border-left:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Pricing</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">6.25%</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;margin-top:6px;">LTV / LTC</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">65.0% LTV</div>
+            </td>
+            <td style="width:22%;padding:8px;border-top:1px solid rgba(43,44,43,0.14);border-left:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Lender / Recourse</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">Bank</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:11px;color:#423C3C;margin-top:1px;">Non-Recourse</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;margin-top:6px;">Amort / IO</div>
+              <div style="font-family:'EB Garamond',Georgia,serif;font-size:13px;color:#2B2C2B;margin-top:1px;">25 yrs / 2 yrs IO</div>
+            </td>
+            <td style="width:34%;padding:8px 18px 8px 8px;border-top:1px solid rgba(43,44,43,0.14);border-left:1px solid rgba(43,44,43,0.14);vertical-align:top;">
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:9px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B68400;">Deal Highlights</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:11px;color:#423C3C;line-height:1.3;margin-top:3px;">Food Lion anchored center in a very small market</div>
+              <div style="font-family:'Barlow',Arial,sans-serif;font-size:11px;color:#423C3C;line-height:1.3;margin-top:3px;">4 year term with 2 years IO</div>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+    </div>
+
+    <div style="background:#2B2C2B;padding:18px 36px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+      <div style="font-family:'EB Garamond',Georgia,serif;font-style:italic;font-size:15px;color:#cfc8b6;">Success Built on Honesty, Integrity and Hard Work.</div>
+      <div style="font-family:'Barlow',Arial,sans-serif;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:#B68400;">medalistcapital.com</div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
